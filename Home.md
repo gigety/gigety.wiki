@@ -10,20 +10,25 @@
 ### [[OAuth2 Flow Explained | OAuth2 Flow Explained]]
 
 ### [[Authorization / Authentication Resource Server  | Authorization / Authentication Resource Server]]
- - Spring Security  
+ - Spring Boot / Spring Security  
  - Thymeleaf  
  - MySQL  
  - Redis Cache server  
 
 ### Web App API  
- - Springboot / Spring Data / Spring Security / Spring REST 
- - Mongodb - for the less sensitive application data
+ - Spring Boot / Spring Data / Spring Security / Spring REST 
+ - Mongodb - for the less sensitive application data. Geospatial features of mongo also are utilized
  - Redis Cache Server  
  - MySQL - for sensitive user account info
+ - Google GeoLocation API
+
 ### Web Client 
    - Reactjs  
    - Redux
    - Semantic UI  
+
+### Messaging Server and Client 
+* Socket.io / NodeJS
 
 ### Mobile Client  
    - React Native  
