@@ -16,15 +16,13 @@
  - Redis Cache server  
 
 ### Web App API  
- - Spring Webflux  
- - Mongodb  
+ - Springboot / Spring Data / Spring Security / Spring REST 
+ - Mongodb - for the less sensitive application data
  - Redis Cache Server  
-
-### Server Side Renderer  
- - Next.js?  
-
+ - MySQL - for sensitive user account info
 ### Web Client 
    - Reactjs  
+   - Redux
    - Semantic UI  
 
 ### Mobile Client  
