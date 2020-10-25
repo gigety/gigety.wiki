@@ -9,7 +9,7 @@
 
 ### [[OAuth2 Flow Explained | OAuth2 Flow Explained]]
 
-### [[Authorization / Authentication Resource Server  | Authorization / Authentication Resource Server]]
+### [[Gigety's Authorization / Resource Server  | Authorization / Authentication Resource Server]]
  - Spring Boot / Spring Security  
  - Thymeleaf  
  - MySQL  
