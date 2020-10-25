@@ -1,4 +1,4 @@
-The Authorization / Authentication Resource Server is a separate SpringBoot server running in its own container named gigety-user-registration. 
+The Authorization / Resource Server is a separate SpringBoot server running in its own container named gigety-user-registration. 
 
 Data for users info is stored in a mysql database which runs in its own container. A Redis cache server is used for locked user accounts.   
 
