@@ -29,6 +29,7 @@
 
 ### Messaging Server and Client 
 * spring-boot-starter-websocket  
+* Mongodb
 * react-stomp / SockJs
 
 ### Mobile Client  
