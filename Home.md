@@ -28,7 +28,8 @@
    - Semantic UI  
 
 ### Messaging Server and Client 
-* Socket.io / NodeJS
+* spring-boot-starter-websocket  
+* react-stomp / SockJs
 
 ### Mobile Client  
    - React Native  
