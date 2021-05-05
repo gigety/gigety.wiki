@@ -35,4 +35,35 @@
 ### Mobile Client  
    - React Native  
 
-### IOT  
+### Current Technologies 
+* Docker / Docker Swarm
+* Traefik / Lets Encrypt / Digital Ocean
+* Nginx (used in local environment in place of Traefik for reference purposes)
+* Spring Boot
+* Spring Security
+* Spring Data
+* Spring Web / Rest
+* Oauth2 / JWT
+* MongoDB
+* MySQL
+* Redis Cache Server
+* ReactJS / Redux
+* ActiveMQ Message Broker. 
+* Web Sockets / STOMP
+
+### Up and coming Tech Stack / Features 
+* Spring Security 5.4
+* Spring Cloud Gateway
+* Keycloak
+* Service Discovery
+* Load Balancing
+* Tracing 
+* Circuit Breaker
+* Configuration
+* Reactive API 
+* Mobile / React Native
+* RxJS
+* Jenkins
+* IOT
+
+
