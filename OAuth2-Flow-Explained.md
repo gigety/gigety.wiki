@@ -6,8 +6,9 @@
 
 
 ## [[Gigety-Web-API | https://github.com/gigety/gigety/tree/master/gigety-web-api]]
-Memo: Architecture enhancement is underway with Spring Security 5.4 and the  Cloud API Gateway. Plan is to cross cut security concerns at the gateway to accommodate up and coming features deployed as micro services.
-The Gigety API is protected via OAuth2 using JWT tokens. This is a stateless workflow that follows the [[authorization_code authorization grant type | https://oauth.net/2/grant-types/authorization-code/]]. 
+Memo: Architecture enhancement is underway with Spring Security 5.4 and the  Cloud API Gateway. Plan is to cross cut security concerns at the gateway to accommodate up and coming features deployed as micro services.  
+
+Current Gigety API is protected via OAuth2 using JWT tokens. This is a stateless workflow that follows the [[authorization_code authorization grant type | https://oauth.net/2/grant-types/authorization-code/]]. 
   
 * A user is redirected to the chosen one of the [[many configured | https://github.com/gigety/gigety/blob/master/gigety-web-api/src/main/resources/application-prod.yml#L29]] authorization servers, this server provides a page to log the user in as well as  ask the user for permission to allow gigety-web-api to use the login to access its configured resources, currently this is just the users email. 
 * Once the user confirms permission and says ok, they are redirected back to the configured redirect uri with an authorization_code that is given to the confidential gigety-web-api application from the [[configured | https://github.com/gigety/gigety/blob/master/gigety-web-api/src/main/resources/application-prod.yml#L29]] authorization provider (google, facebook, gigety auth / resource server) that is chosen to be used by end user. Here the request state parameter is checked to be the same as the one sent in original redirect. Then the authorization code is redirected back to authorization server in order to obtain an access token that is sent back to gigety-web-api 
