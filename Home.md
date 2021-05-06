@@ -55,6 +55,7 @@
 * Spring Security 5.4
 * Spring Cloud Gateway
 * Keycloak
+* OpenID COnnect
 * Service Discovery
 * Load Balancing
 * Tracing 
