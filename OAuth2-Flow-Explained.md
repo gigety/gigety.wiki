@@ -3,7 +3,7 @@
 * After the user is redirected back to the client, verify the state matches
 * Exchange the authorization code for an access token
 
-[[https://github.com/gigety/images/blob/master/oauth.png]]
+[[https://github.com/gigety/images/blob/master/oauthFlow.png]]
 
 ## [[Gigety-Web-API | https://github.com/gigety/gigety/tree/master/gigety-web-api]]
 
