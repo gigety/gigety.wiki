@@ -7,7 +7,7 @@
 
 ## [[Gigety-Web-API | https://github.com/gigety/gigety/tree/master/gigety-web-api]]
 
-Current Gigety API is protected via OAuth2 using JWT tokens. This is a stateless workflow that follows the [[authorization_code authorization grant type | https://oauth.net/2/grant-types/authorization-code/]]. As new services are growing to accommodate new ideas, Gigety has found a need to hand off security concerns to the gateway. Amongst other enhancements a plan is in effect to ease these service / feature deployments with safety in mind. 🙂
+Current Gigety API is protected via OAuth2 using JWT tokens. This is a stateless workflow that follows the [[authorization_code authorization grant type | https://oauth.net/2/grant-types/authorization-code/]]. As new services are growing to accommodate new ideas, Gigety has found a need to hand off security concerns to the gateway. Services will be deployed as resource servers behind the gateway.
 ### Common Flow  
 * As a contract just settled a user wants to access gigety to check for potential future gigs.  
 * User chooses a login and is redirected to the chosen one of [[many configured | https://github.com/gigety/gigety/blob/master/gigety-web-api/src/main/resources/application-prod.yml#L29]] authorization servers, this server provides a page to log the user in as well as  ask the user for permission to allow gigety-web-api to use the login to access its configured resources, currently this is just the users email. 
