@@ -24,5 +24,5 @@ Current Gigety API is protected via OAuth2 using JWT tokens. This is a stateless
 
 ## [[Gigety User Registration  | https://github.com/gigety/gigety/tree/master/gigety-user-registration]]
 The gigety-user-registration application is the custom authorization / resource server developed by gigety
-* [[Authorization Server | https://github.com/samuelsegal/gigety/blob/master/gigety-user-registration/src/main/java/com/gigety/ur/conf/AuthorizationServerConfiguration.java]]
-* [[Resource Server | https://github.com/samuelsegal/gigety/blob/master/gigety-user-registration/src/main/java/com/gigety/ur/conf/ResourceServerConfiguration.java]]
+* [[Authorization Server | https://github.com/gigety/gigety/blob/master/gigety-user-registration/src/main/java/com/gigety/ur/conf/AuthorizationServerConfiguration.java]]
+* [[Resource Server | https://github.com/gigety/gigety/blob/master/gigety-user-registration/src/main/java/com/gigety/ur/conf/ResourceServerConfiguration.java]]
