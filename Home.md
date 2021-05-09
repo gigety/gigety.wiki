@@ -31,8 +31,7 @@
 * spring-boot-starter-websocket  
 * Mongodb
 * react-stomp / SockJs
-
-The first milestone has been branched off to https://github.com/gigety/gigety/tree/gigety-non-reactive.  
+Milestone 1 has been branched off to https://github.com/gigety/gigety/tree/gigety-non-reactive.  
 
 #
 
