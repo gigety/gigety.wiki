@@ -45,7 +45,6 @@ Milestone 1 has been branched off to https://github.com/gigety/gigety/tree/giget
 * enhanced deployment options
 * improved tracing
 * mobile application  
-* reactivity - looking forward to demonstrate a reactive API/UI relationship
 
 #### Milestone 2 Technologies: 
 * Spring Cloud Gateway 
