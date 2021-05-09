@@ -65,7 +65,7 @@ Milestone 1 has been branched off to https://github.com/gigety/gigety/tree/giget
 * Jenkins
 
 ### References: 
-* [An excellent explanation of Reactive Functional Programming (RFP)](https://blog.danlew.net/2017/07/27/an-introduction-to-functional-reactive-programming/)
+* [An excellent explanation of Reactive Functional Programming (RFP)](https://blog.danlew.net/2017/07/27/an-introduction-to-functional-reactive-programming/) -> Reactive Streams combined with Functional Operators
 
 
 
