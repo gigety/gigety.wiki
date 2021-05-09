@@ -7,7 +7,7 @@
   - [[Nginx | Nginx]] - Reverse Proxy for local deployment as well as local docker-compose deployment
   - Docker Swarm - Orchestration for containers. we use docker stack for declarative approach in docker-compose yaml's.
 
-### [[OAuth2 Flow Explained | OAuth2 Flow Explained]]
+### [[Current OAuth2 Flow Explained | OAuth2 Flow Explained]]
 
 ### [[Gigety's Authorization / Resource Server  | Authorization / Authentication Resource Server]]
  - Spring Boot / Spring Security  
