@@ -58,7 +58,7 @@ Milestone 1 has been branched off to https://github.com/gigety/gigety/tree/giget
   * Load Balancing (maybe)
   * Tracing 
   * Circuit Breaker (maybe)
-  * Configuration (maybe)
+  * Cloud Configuration of Services  
 * Reactive API's
 * Adding a Vue client to compare with React. Both JS and Native.
 * RSocket for messaging
