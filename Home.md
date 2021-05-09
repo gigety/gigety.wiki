@@ -33,7 +33,7 @@
 * react-stomp / SockJs  
 * ActiveMQ message broker  
 
-Milestone 1 has been branched off to https://github.com/gigety/gigety/tree/gigety-non-reactive.  
+Milestone 1 has been branched off to https://github.com/gigety/gigety/tree/non-reactive-milestone-1.  
 
 #
 
