@@ -29,7 +29,7 @@ gigety-reactjs           - front end reactjs application
 ```docker stack deploy -c prod.yml gigety```
 
 #### Note:  
-Currently I create the prod.yml on my local environment, the sftp the prod.yml to production.  
+Currently I create the prod.yml on my local environment, then sftp the prod.yml to production.  
 Using docker secrets files requires me to do a global replace of /Users/samuelsegal/git/gigety to /root. I do this using vim with following vim command:
 ```:%s/Users\/samuelsegal\/git\/gigety\//root//g```
 
