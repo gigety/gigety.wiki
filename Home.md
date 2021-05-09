@@ -30,7 +30,9 @@
 ### Messaging Server and Client 
 * spring-boot-starter-websocket  
 * Mongodb
-* react-stomp / SockJs
+* react-stomp / SockJs  
+* ActiveMQ message broker  
+
 Milestone 1 has been branched off to https://github.com/gigety/gigety/tree/gigety-non-reactive.  
 
 #
@@ -51,7 +53,7 @@ Milestone 1 has been branched off to https://github.com/gigety/gigety/tree/giget
 * OpenID Connect Flow (Authorization code + PKCE)
 * Offload Authorization Server to Keycloak
 * Reactive Streams with Back pressure ability
-* microservices: Spring Cloud Native
+* micro-services: Spring Cloud Native
   * Service Discovery (maybe)
   * Load Balancing (maybe)
   * Tracing 
@@ -62,32 +64,7 @@ Milestone 1 has been branched off to https://github.com/gigety/gigety/tree/giget
 * RSocket for messaging
 * Jenkins
 
-Some current features include:  
-* social login
-* oauth2 
-* geolocation 
-* messaging over web sockets
-* SPA
-* container orchestration.  
 
-### Current Technologies 
-* Docker / Docker Swarm
-* Traefik / Lets Encrypt / Digital Ocean
-* Nginx (used in local environment in place of Traefik for reference purposes)
-* Spring Boot
-* Spring Security
-* Spring Data
-* Spring Web / Rest
-* Oauth2 / JWT
-* MongoDB
-* MySQL
-* Redis Cache Server
-* ReactJS / Redux
-* ActiveMQ Message Broker. 
-* Web Sockets / STOMP
-* Google Geolocation API
-
-#
 
 
 
